@@ -5,7 +5,7 @@ description: How to get up and running with ecosyste.ms.
 
 ecosyste.ms serves a wide range of people - developers, researchers, policymakers, funders, and commercial teams. This hub points you to the right place to begin, whether you’re reusing our data under open licences, integrating ecosyste.ms at work, joining the team, or contributing to the project. A single starting point for understanding how to access, use, and build on ecosyste.ms.
 
-[Make your first API call](/docs/guides/first-api-call/) · [Local development setup](/docs/guides/development/) · [ecosystems architecture overview](/docs/guides/architecture/)
+[Make your first API call](/docs/guides/first-api-call/) · [Local development setup](/docs/guides/development/) · [ecosyste.ms architecture overview](/docs/guides/architecture/)
 
 {{< cards >}}
   {{< card link="get-started/oss/" title="OSS Reusers" subtitle="For open source developers looking to use ecosyste.ms data." >}}

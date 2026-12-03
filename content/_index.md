@@ -20,7 +20,7 @@ aliases:
   <div id="get-started-links">
     <a href="/docs/guides/first-api-call/">Make your first API call</a>
     <a href="/docs/guides/development/">Local development setup</a>
-    <a href="/docs/guides/architecture/">ecosystems architecture overview</a>
+    <a href="/docs/guides/architecture/">ecosyste.ms architecture overview</a>
   </div>
 
   <hr />
