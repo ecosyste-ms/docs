@@ -7,7 +7,7 @@ Rate limits apply to all requests to ensure the service is responsive and availa
 
 ## Default rate limits
 
-We operate a rate limiting system for unatuhenticated access. Read more about [unauthenticated access](/docs/usage/authentication/)
+We operate a rate limiting system for unatuhenticated access. Read more about [unauthenticated access](/docs/usage/authentication/).
 
 ## Commercial rate limits
 
