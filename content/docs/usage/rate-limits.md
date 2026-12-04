@@ -3,7 +3,9 @@ weight: 1
 title: Rate limits
 ---
 
-Rate limits apply to all requests to ensure the service is responsive and available for all users. Your rate limit depends upon your [access method](/docs/usage/authentication/) and [paid service tier](/docs/usage/pricing):
+Rate limits apply to all requests to ensure the service is responsive and available for all users.
+Your rate limit depends upon your [access method](/docs/usage/authentication/) and
+[paid service tier](https://ecosyste.ms/pricing):
 
 ## Default rate limits
 
